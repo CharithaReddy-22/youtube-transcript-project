@@ -1,0 +1,20 @@
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables (API keys)
+.env
+
+# OS junk
+.DS_Store
+
+# Streamlit files
+.streamlit/
+
+# Audio files
+*.mp3
+*.webm
+audio/
